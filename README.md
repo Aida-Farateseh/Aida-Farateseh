@@ -41,7 +41,7 @@ An e-commerce platform featuring:
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AEF21)
 
 * 🌍 I'm based in Sweden
-* ✉️ You can contact me at [himmelojord312@gmail.com](mailto:himmelojord312@gmail.com)
+* ✉️ You can contact me at [elena.developer26@gmail.com](mailto:elena.developer26@gmail.com)
 
 ### 🌐 Socials
 
