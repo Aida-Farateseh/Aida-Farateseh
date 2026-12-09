@@ -42,9 +42,9 @@ An e-commerce platform featuring:
 
 ### 📊 GitHub Stats
 
-![Aida's GitHub stats](https://github-readme-stats.vercel.app/api?username=AEF21&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AEF21&layout=compact)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AEF21)
+![Aida's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aida-Farateseh&show_icons=true&theme=default)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aida-Farateseh&layout=compact)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Aida-Farateseh)
 
 ### 🌐 Contact
 
