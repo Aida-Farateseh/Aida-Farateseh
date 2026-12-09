@@ -1,8 +1,11 @@
 # Hi there 👋
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4F46E5&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Aida+Farateseh;Full+Stack+Developer+Student;React+%2B+TypeScript+%2B+Java+Spring+Boot)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4F46E5&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Aida+Farateseh;Full+Stack+Software+Developer;React+%2B+TypeScript+%2B+Java+Spring+Boot)
+I am a Fullstack Software Developer based on Java, graduated from Lexicon Växjö in 2026. I build responsive, accessible web applications with HTML, CSS, JavaScript, React, TypeScript and Vite on the frontend, paired with Java, Spring Boot, Spring Data JPA and MySQL on the backend. I work with RESTful APIs, unit testing, Git and GitHub, and completed a 12-week workplace-based placement through Nexer AB. I'm looking for a junior developer role, in Värmland or hybrid.
 
-I am a dedicated Software Development student currently navigating through the second module of my intensive three-part program. Having mastered the art of structuring and styling responsive websites with HTML and CSS, I have expanded into JavaScript, DOM manipulation, and asynchronous logic. I'm now building full-stack applications with React, TypeScript, and Vite on the frontend, paired with Java Spring Boot and MySQL on the backend.
+Short bio (GitHub's 160-character limit)
+
+Fullstack developer (Java, Spring Boot, React, TypeScript) | Lexicon Växjö graduate 2026 | Open to junior roles in Värmland & hybrid
 
 ### 🔧 Tech Stack
 
